@@ -12,6 +12,18 @@
 
 DeeJay is a full DJ mixer for your phone: two decks with jog wheels, sync, cue, loops, effects and pads, on-device stem separation, BPM and key analysis, a library and mix recording. Everything happens on the phone. No internet permission.
 
+### Decks
+
+- **Two full decks:** Jog wheels, pitch, sync, cue and loops.
+- **Stems:** Separate vocals, drums, bass and melody on the phone.
+- **Pads and effects:** Hot cues, rolls, filters and more.
+
+### Studio
+
+- **BPM and key:** Analysed on the phone.
+- **Layouts:** Beginner, classic and professional, portrait or landscape.
+- **Mix recording:** Record and export your sets.
+
 ## Download the DeeJay APK
 
 - **Official download:** [torusapps.com/deejay](https://torusapps.com/deejay/), with the app's screens, release notes and privacy X-ray.
